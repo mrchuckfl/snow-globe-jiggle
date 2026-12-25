@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #111;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+}
+
+canvas {
+  display: block;
+}
